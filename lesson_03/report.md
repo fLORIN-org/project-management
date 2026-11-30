@@ -1,10 +1,10 @@
 # Отчёт. Уточняем требования
 
-Репозиторий: [project-management](https://github.com/fLORIN-org/project-management)
+Репозиторий: https://github.com/fLORIN-org/project-management
 
-Проект: [СЕВЕР — учебный запуск интернет-магазина](https://b24-1b230t.bitrix24.ru/workgroups/group/1/)
+Проект: https://b24-1b230t.bitrix24.ru/workgroups/group/1/
 
-Задача: [Подготовить проверки последнего товара](https://b24-1b230t.bitrix24.ru/company/personal/user/1/tasks/task/view/5/)
+Задача: https://b24-1b230t.bitrix24.ru/company/personal/user/1/tasks/task/view/5/
 
 ## Скриншоты
 
